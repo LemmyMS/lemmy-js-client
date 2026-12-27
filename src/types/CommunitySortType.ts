@@ -16,4 +16,5 @@ export type CommunitySortType =
   | "comments"
   | "posts"
   | "subscribers"
-  | "subscribers_local";
+  | "subscribers_local"
+  | "relevance";

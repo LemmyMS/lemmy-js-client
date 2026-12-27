@@ -7,4 +7,5 @@ export type MultiCommunitySortType =
   | "name_desc"
   | "communities"
   | "subscribers"
-  | "subscribers_local";
+  | "subscribers_local"
+  | "relevance";

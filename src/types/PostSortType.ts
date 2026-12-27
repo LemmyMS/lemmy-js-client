@@ -12,4 +12,5 @@ export type PostSortType =
   | "most_comments"
   | "new_comments"
   | "controversial"
-  | "scaled";
+  | "scaled"
+  | "relevance";

@@ -3,4 +3,5 @@
 /**
  * The person sort type.
  */
-export type PersonSortType = "new" | "old" | "post_score" | "comment_score";
+export type PersonSortType =
+  "new" | "old" | "post_score" | "comment_score" | "relevance";

@@ -3,6 +3,7 @@ import type { CommunityId } from "./CommunityId";
 import type { ListingType } from "./ListingType";
 import type { PaginationCursor } from "./PaginationCursor";
 import type { PersonId } from "./PersonId";
+import type { SearchSortType } from "./SearchSortType";
 import type { SearchType } from "./SearchType";
 
 /**
@@ -19,6 +20,10 @@ export type Search = {
   creator_id?: PersonId;
   creator_username?: string;
   type_?: SearchType;
+  /**
+   * Sort order for search results. Defaults to relevance.
+   */
+  sort?: SearchSortType;
   /**
    * Filter to within a given time range, in seconds.
    * IE 60 would give results for the past minute.
